@@ -34,11 +34,11 @@ Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento d
 ## Instalação e execução
 
 1. Instale o XAMPP e inicie **Apache** e **MySQL** no painel.
-2. Copie os arquivos deste repositório para `C:\xampp\htdocs\regua-machado-dev\`. Mantenha os PHP/HTML na raiz dessa pasta.
+2. Copie os arquivos deste repositório para `C:\xampp\htdocs\regua-machado-main\`. Mantenha os PHP/HTML na raiz dessa pasta.
 3. Abra `http://localhost/phpmyadmin/`.
-4. Para uma **instalação limpa**, use a aba **SQL** do phpMyAdmin para executar `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_dev`, as seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
-5. Confira a conexão em `Config.php`: host `localhost`, banco `forja_corte_dev`, usuário e senha de seu ambiente local. A configuração incluída é apenas para o XAMPP local de desenvolvimento.
-6. Abra `http://localhost/regua-machado-dev/`.
+4. Para uma **instalação limpa**, use a aba **SQL** do phpMyAdmin para executar `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_main`, as seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
+5. Confira a conexão em `Config.php`: host `localhost`, banco `forja_corte_main`, usuário e senha de seu ambiente local. A configuração incluída é apenas para o XAMPP local de desenvolvimento.
+6. Abra `http://localhost/regua-machado-main/`.
 
 **Atenção:** não execute o script de instalação limpa sobre uma base já preenchida. Faça backup antes de qualquer restauração. O banco de testes completo não foi publicado neste repositório para evitar exposição de cadastros e movimentações. Ele deve ser compartilhado separadamente apenas se necessário para a avaliação e com dados fictícios.
 
