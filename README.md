@@ -7,7 +7,7 @@
 
 Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento de serviços, acompanhamento da agenda dos profissionais e registro de movimentações financeiras. O sistema é um **protótipo acadêmico executado localmente**, não uma aplicação pronta para produção.
 
-## Integrantes do grupo
+## Equipe e autoria
 
 - Murillo Gonçalves Oliveira de Souza
 - Luca Coppi Barros
@@ -36,8 +36,8 @@ Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento d
 1. Instale o XAMPP e inicie **Apache** e **MySQL** no painel.
 2. Copie os arquivos deste repositório para `C:\xampp\htdocs\regua-machado-main\`. Mantenha os PHP/HTML na raiz dessa pasta.
 3. Abra `http://localhost/phpmyadmin/`.
-4. Para uma **instalação limpa**, use a aba **SQL** do phpMyAdmin para executar `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_main`, as seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
-5. Confira a conexão em `Config.php`: host `localhost`, banco `forja_corte_main`, usuário e senha de seu ambiente local. A configuração incluída é apenas para o XAMPP local de desenvolvimento.
+4. Para uma **instalação limpa**, use a aba **SQL** do phpMyAdmin para executar `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_dev`, as seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
+5. Confira a conexão em `Config.php`: host `localhost`, banco `forja_corte_dev`, usuário e senha de seu ambiente local. Por padrão, a configuração usa `root` com senha vazia, exclusivamente para desenvolvimento local. Não utilize essas credenciais em produção.
 6. Abra `http://localhost/regua-machado-main/`.
 
 **Atenção:** não execute o script de instalação limpa sobre uma base já preenchida. Faça backup antes de qualquer restauração. O banco de testes completo não foi publicado neste repositório para evitar exposição de cadastros e movimentações. Ele deve ser compartilhado separadamente apenas se necessário para a avaliação e com dados fictícios.
@@ -66,18 +66,14 @@ Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento d
 | `Config.php` | Conexão e consultas auxiliares |
 | `Database.sql` | Criação do banco para instalação limpa |
 
-## Exemplos de funcionamento
+## Demonstração
 
-O funcionamento pode ser demonstrado no vídeo entregue pelo Teams ou por link externo. Capturas de tela podem ser adicionadas futuramente para apresentação no portfólio.
+Capturas de tela e vídeo demonstrativo serão adicionados nesta seção.
 
 ## Testes e limitações
 
 Foram realizados testes manuais no XAMPP de cadastro, múltiplos serviços, conflitos de horário, limites do expediente, agenda e caixa. Não há suíte automatizada nem testes completos de segurança e concorrência. Não há autenticação de usuários, pagamento parcial ou controle independente de status por serviço.
 
-## Vídeo de apresentação
-
-A gravação de apresentação será entregue separadamente pelo Teams ou por link, conforme orientações do professor. Todos os integrantes devem participar com câmera aberta durante suas respectivas falas.
-
 ## Contexto acadêmico
 
-Projeto desenvolvido para a disciplina de Projeto Interdisciplinar de Curso I (PIC I). O repositório documenta a versão acadêmica de entrega.
+Projeto desenvolvido para a disciplina de Projeto Interdisciplinar de Curso I (PIC I). O repositório documenta a versão acadêmica do projeto, desenvolvida em equipe. Não deve ser utilizado com dados reais de clientes ou exposto à internet sem revisão de segurança e implementação de autenticação.
