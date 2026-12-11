@@ -1,0 +1,21 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+Config.local.php
+
+# Local database exports (keep Database.sql tracked)
+/forja_corte_dev.sql
+*.sql.gz
+*.sql.zip
+/backups/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
