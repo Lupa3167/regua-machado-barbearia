@@ -14,7 +14,7 @@ Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento d
 - Lucas Araújo Alves
 - Felipe Adriano Zen
 - Mariana de Moraes Ramos
-- Marcos Paulo
+- Marcos Paulo dos Santos
 
 ## Tecnologias
 
@@ -38,7 +38,7 @@ Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento d
 3. Abra `http://localhost/phpmyadmin/`.
 4. Para uma **instalação limpa**, use a aba **SQL** do phpMyAdmin para executar `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_dev`, as seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
 5. Confira a conexão em `Config.php`: host `localhost`, banco `forja_corte_dev`, usuário e senha de seu ambiente local. Por padrão, a configuração usa `root` com senha vazia, exclusivamente para desenvolvimento local. Não utilize essas credenciais em produção.
-6. Abra `http://localhost/regua-machado-main/`.
+6. Abra `http://localhost/regua-machado-barbearia-main/`.
 
 **Atenção:** não execute o script de instalação limpa sobre uma base já preenchida. Faça backup antes de qualquer restauração. O banco de testes completo não foi publicado neste repositório para evitar exposição de cadastros e movimentações. Ele deve ser compartilhado separadamente apenas se necessário para a avaliação e com dados fictícios.
 
@@ -65,10 +65,6 @@ Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento d
 | `Caixa.php` | Movimentações financeiras |
 | `Config.php` | Conexão e consultas auxiliares |
 | `Database.sql` | Criação do banco para instalação limpa |
-
-## Demonstração
-
-Capturas de tela e vídeo demonstrativo serão adicionados nesta seção.
 
 ## Testes e limitações
 
