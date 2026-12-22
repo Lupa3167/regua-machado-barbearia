@@ -1,6 +1,6 @@
 # Régua & Machado — Barbearia
 
-> **PIC I | Engenharia de Computação | EEP/FUMEP**  
+> **Projeto Interdisciplinar de Computação I (PIC I) | Engenharia de Computação | EEP/FUMEP**  
 > Protótipo acadêmico para gestão de atendimentos em barbearia.
 
 ![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
@@ -48,11 +48,27 @@ O projeto foi desenvolvido como atividade da disciplina **Projeto Interdisciplin
 - Controle de caixa com lançamentos de entrada e saída.
 - Registro do recebimento de agendamentos, evitando duplicação pelo fluxo normal da interface.
 
-## Demonstração e materiais
+## Demonstração
 
-As capturas de tela e o PDF de apresentação serão disponibilizados diretamente neste repositório, na pasta `docs/imagens/`, para que a documentação do projeto possa ser consultada pelo próprio GitHub.
+As capturas abaixo mostram as principais telas da aplicação em execução local. As imagens estão armazenadas na pasta [`imagens/`](./imagens/) deste repositório.
 
-O repositório não contém links para pastas externas de armazenamento.
+### Tela inicial
+
+![Tela inicial do sistema, com acesso à agenda, ao agendamento e ao caixa](./imagens/tela_inicial.png)
+
+### Agenda
+
+![Agenda do dia, organizada por horário e profissional](./imagens/agenda.png)
+
+### Agendamento
+
+![Tela de cadastro de cliente e agendamento de múltiplos serviços](./imagens/agendamento.png)
+
+### Caixa
+
+![Controle de caixa, lançamento manual e saldo do dia](./imagens/caixa.png)
+
+> As capturas foram feitas em ambiente local, sem dados reais de clientes. O documento PDF de apresentação não faz parte deste repositório; ele será disponibilizado separadamente.
 
 ## Requisitos
 
@@ -66,14 +82,14 @@ O repositório não contém links para pastas externas de armazenamento.
 ## Instalação e execução
 
 1. Instale o [XAMPP](https://www.apachefriends.org/) e inicie os serviços **Apache** e **MySQL** pelo painel de controle.
-2. Copie os arquivos do repositório para a pasta `C:\\xampp\\htdocs\\regua-machado-barbearia-main\\`. Mantenha os arquivos PHP e HTML na raiz dessa pasta.
+2. Copie os arquivos do repositório para a pasta `C:\xampp\htdocs\regua-machado-barbearia-main\`. Mantenha os arquivos PHP e HTML na raiz dessa pasta.
 3. Acesse o [phpMyAdmin](http://localhost/phpmyadmin/).
 4. Para uma **instalação limpa**, abra a aba **SQL** e execute o arquivo `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_dev`, seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
 5. Confira as configurações de conexão em `Config.php`:
    - Host: `localhost`
    - Banco: `forja_corte_dev`
    - Usuário e senha: conforme a configuração local do MySQL/MariaDB.
-   
+
    Por padrão, o projeto utiliza o usuário `root` com senha vazia, exclusivamente para desenvolvimento local. Não utilize essas credenciais em produção.
 6. Abra [http://localhost/regua-machado-barbearia-main/](http://localhost/regua-machado-barbearia-main/).
 
@@ -81,7 +97,7 @@ O repositório não contém links para pastas externas de armazenamento.
 
 ## Estrutura do projeto
 
-| Arquivo | Responsabilidade |
+| Arquivo ou diretório | Responsabilidade |
 |---|---|
 | `index.php` / `Pagina_inicial.html` | Entrada e navegação da aplicação |
 | `Agendamento.php` | Formulário de agendamento |
@@ -91,6 +107,7 @@ O repositório não contém links para pastas externas de armazenamento.
 | `Caixa.php` | Movimentações financeiras |
 | `Config.php` | Conexão com o banco e consultas auxiliares |
 | `Database.sql` | Criação do banco para instalação limpa |
+| `imagens/` | Capturas de tela utilizadas nesta documentação |
 
 ## Testes e limitações conhecidas
 
@@ -106,6 +123,6 @@ Limitações conhecidas da versão acadêmica:
 
 ## Contexto acadêmico e uso
 
-Este repositório documenta a versão acadêmica do projeto, desenvolvido em equipe para o PIC I. O sistema deve ser utilizado em ambiente local e com dados fictícios.
+Este repositório documenta a versão acadêmica do projeto, desenvolvido em equipe para o **Projeto Interdisciplinar de Computação I (PIC I)**. O sistema deve ser utilizado em ambiente local e com dados fictícios.
 
 **Não utilize dados reais de clientes nem exponha a aplicação à internet sem uma revisão de segurança, implementação de autenticação e adequação das configurações do ambiente.**
