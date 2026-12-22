@@ -12,7 +12,7 @@
 
 O **Régua & Machado — Barbearia** é um sistema desenvolvido em equipe para apoiar a rotina de uma barbearia. O protótipo reúne cadastro de clientes, agendamento de serviços, organização da agenda dos profissionais e registro de movimentações financeiras.
 
-O projeto foi desenvolvido como atividade da disciplina **Projeto Interdisciplinar de Curso I (PIC I)**, no curso de Engenharia de Computação da EEP/FUMEP. A aplicação foi pensada para execução local e fins acadêmicos, não como um produto pronto para produção.
+O projeto foi desenvolvido como atividade da disciplina **Projeto Interdisciplinar de Computação I (PIC I)**, no curso de Engenharia de Computação da EEP/FUMEP. A aplicação foi pensada para execução local e fins acadêmicos, não como um produto pronto para produção.
 
 ## Equipe e autoria
 
