@@ -68,7 +68,7 @@ As capturas abaixo mostram as principais telas da aplicação em execução loca
 
 ![Controle de caixa, lançamento manual e saldo do dia](./imagens/caixa.png)
 
-> As capturas foram feitas em ambiente local, sem dados reais de clientes. O documento PDF de apresentação não faz parte deste repositório; ele será disponibilizado separadamente.
+> As capturas foram feitas em ambiente local, sem dados reais de clientes.
 
 ## Requisitos
 
