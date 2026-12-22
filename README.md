@@ -3,9 +3,16 @@
 > **PIC I | Engenharia de Computação | EEP/FUMEP**  
 > Protótipo acadêmico para gestão de atendimentos em barbearia.
 
-## Objetivo
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-MariaDB%20%2F%20MySQL-4479A1?logo=mysql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?logo=bootstrap&logoColor=white)
+![Status](https://img.shields.io/badge/status-prot%C3%B3tipo%20acad%C3%AAmico-orange)
 
-Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento de serviços, acompanhamento da agenda dos profissionais e registro de movimentações financeiras. O sistema é um **protótipo acadêmico executado localmente**, não uma aplicação pronta para produção.
+## Sobre o projeto
+
+O **Régua & Machado — Barbearia** é um sistema desenvolvido em equipe para apoiar a rotina de uma barbearia. O protótipo reúne cadastro de clientes, agendamento de serviços, organização da agenda dos profissionais e registro de movimentações financeiras.
+
+O projeto foi desenvolvido como atividade da disciplina **Projeto Interdisciplinar de Curso I (PIC I)**, no curso de Engenharia de Computação da EEP/FUMEP. A aplicação foi pensada para execução local e fins acadêmicos, não como um produto pronto para produção.
 
 ## Equipe e autoria
 
@@ -16,60 +23,91 @@ Apoiar a rotina de uma barbearia por meio de cadastro de clientes, agendamento d
 - Mariana de Moraes Ramos
 - Marcos Paulo dos Santos
 
-## Tecnologias
+## Tecnologias utilizadas
 
-- PHP 8.2 e PDO (acesso ao banco)
-- MariaDB / MySQL compatível
-- Apache via XAMPP
-- HTML, CSS e JavaScript
-- Bootstrap 5.3.3 via CDN (internet necessária para carregar o Bootstrap)
+| Tecnologia | Aplicação |
+|---|---|
+| PHP 8.2 | Lógica da aplicação e processamento das operações |
+| PDO | Acesso ao banco de dados |
+| MariaDB / MySQL | Persistência dos dados |
+| Apache / XAMPP | Ambiente de execução local |
+| HTML, CSS e JavaScript | Estrutura, apresentação e interatividade |
+| Bootstrap 5.3.3 | Componentes e estilos da interface via CDN |
 
-## Requisitos
-
-- Windows com XAMPP (ou ambiente equivalente com Apache, PHP e MariaDB/MySQL)
-- Extensão PHP PDO MySQL habilitada
-- Navegador atualizado
-- Porta e serviço de banco disponíveis (evite conflito entre instalações de MySQL e MariaDB)
-
-## Instalação e execução
-
-1. Instale o XAMPP e inicie **Apache** e **MySQL** no painel.
-2. Copie os arquivos deste repositório para `C:\xampp\htdocs\regua-machado-main\`. Mantenha os PHP/HTML na raiz dessa pasta.
-3. Abra `http://localhost/phpmyadmin/`.
-4. Para uma **instalação limpa**, use a aba **SQL** do phpMyAdmin para executar `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_dev`, as seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
-5. Confira a conexão em `Config.php`: host `localhost`, banco `forja_corte_dev`, usuário e senha de seu ambiente local. Por padrão, a configuração usa `root` com senha vazia, exclusivamente para desenvolvimento local. Não utilize essas credenciais em produção.
-6. Abra `http://localhost/regua-machado-barbearia-main/`.
-
-**Atenção:** não execute o script de instalação limpa sobre uma base já preenchida. Faça backup antes de qualquer restauração. O banco de testes completo não foi publicado neste repositório para evitar exposição de cadastros e movimentações. Ele deve ser compartilhado separadamente apenas se necessário para a avaliação e com dados fictícios.
+> É necessária conexão com a internet para carregar o Bootstrap pela CDN.
 
 ## Funcionalidades
 
-- Cadastro e seleção de clientes
-- Seleção de serviços e profissionais a partir do banco
-- Agendamentos com múltiplos serviços e profissionais
-- Cálculo de duração, horário final e valor total
-- Validação do expediente adotado (08:00–19:00) e verificação de conflitos de horários
-- Visualização da agenda por data e profissional; alteração de status
-- Caixa com lançamentos de entrada/saída e recebimento de agendamentos
-- Registro de pagamento de agendamento, evitando duplicação pelo fluxo normal da interface
+- Cadastro e seleção de clientes.
+- Consulta e seleção de serviços e profissionais cadastrados.
+- Agendamentos com múltiplos serviços e profissionais.
+- Cálculo da duração, horário final e valor total do atendimento.
+- Validação do expediente adotado (08:00–19:00) e verificação de conflitos de horários.
+- Visualização da agenda por data e profissional.
+- Alteração do status dos agendamentos.
+- Controle de caixa com lançamentos de entrada e saída.
+- Registro do recebimento de agendamentos, evitando duplicação pelo fluxo normal da interface.
+
+## Demonstração e materiais
+
+As capturas de tela e o material de apresentação do projeto estão organizados na pasta **Linkedin** do Google Drive:
+
+[ Acessar imagens e apresentação do projeto](https://drive.google.com/drive/folders/1nx2E5Uj2jc5x2FxSpvd690gS4smuNdAO)
+
+O PDF de apresentação permanece no Drive; ele não faz parte dos arquivos de execução do sistema.
+
+## Requisitos
+
+- Windows com XAMPP ou ambiente equivalente.
+- Apache e PHP 8.2.
+- MariaDB ou MySQL.
+- Extensão PHP PDO MySQL habilitada.
+- Navegador atualizado.
+- Porta e serviço de banco de dados disponíveis. Evite conflitos entre instalações simultâneas de MySQL e MariaDB.
+
+## Instalação e execução
+
+1. Instale o [XAMPP](https://www.apachefriends.org/) e inicie os serviços **Apache** e **MySQL** pelo painel de controle.
+2. Copie os arquivos do repositório para a pasta `C:\xampp\htdocs\regua-machado-barbearia-main\`. Mantenha os arquivos PHP e HTML na raiz dessa pasta.
+3. Acesse o [phpMyAdmin](http://localhost/phpmyadmin/).
+4. Para uma **instalação limpa**, abra a aba **SQL** e execute o arquivo `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_dev`, seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
+5. Confira as configurações de conexão em `Config.php`:
+   - Host: `localhost`
+   - Banco: `forja_corte_dev`
+   - Usuário e senha: conforme a configuração local do MySQL/MariaDB.
+   
+   Por padrão, o projeto utiliza o usuário `root` com senha vazia, exclusivamente para desenvolvimento local. Não utilize essas credenciais em produção.
+6. Abra [http://localhost/regua-machado-barbearia-main/](http://localhost/regua-machado-barbearia-main/).
+
+> **Atenção:** não execute o script de instalação limpa sobre uma base já preenchida. Faça backup antes de qualquer restauração. O banco de testes completo não foi publicado neste repositório para evitar exposição de cadastros e movimentações; caso seja necessário compartilhá-lo para avaliação, utilize apenas dados fictícios.
 
 ## Estrutura do projeto
 
 | Arquivo | Responsabilidade |
 |---|---|
-| `index.php` / `Pagina_inicial.html` | Entrada e navegação |
+| `index.php` / `Pagina_inicial.html` | Entrada e navegação da aplicação |
 | `Agendamento.php` | Formulário de agendamento |
 | `Cad_Cli.php` | Cadastro de clientes |
-| `Processar_agendamento.php` | Validações e persistência de agendamentos |
-| `Coresatt.php` | Agenda e status |
+| `Processar_agendamento.php` | Validações e persistência dos agendamentos |
+| `Coresatt.php` | Agenda e atualização de status |
 | `Caixa.php` | Movimentações financeiras |
-| `Config.php` | Conexão e consultas auxiliares |
+| `Config.php` | Conexão com o banco e consultas auxiliares |
 | `Database.sql` | Criação do banco para instalação limpa |
 
-## Testes e limitações
+## Testes e limitações conhecidas
 
-Foram realizados testes manuais no XAMPP de cadastro, múltiplos serviços, conflitos de horário, limites do expediente, agenda e caixa. Não há suíte automatizada nem testes completos de segurança e concorrência. Não há autenticação de usuários, pagamento parcial ou controle independente de status por serviço.
+Foram realizados testes manuais no XAMPP envolvendo cadastro, múltiplos serviços, conflitos de horário, limites do expediente, agenda e caixa.
 
-## Contexto acadêmico
+Limitações conhecidas da versão acadêmica:
 
-Projeto desenvolvido para a disciplina de Projeto Interdisciplinar de Curso I (PIC I). O repositório documenta a versão acadêmica do projeto, desenvolvida em equipe. Não deve ser utilizado com dados reais de clientes ou exposto à internet sem revisão de segurança e implementação de autenticação.
+- Não há suíte de testes automatizados.
+- Não foram realizados testes completos de segurança e concorrência.
+- Não há autenticação de usuários.
+- Não há suporte a pagamento parcial.
+- O status é controlado no nível do agendamento, sem controle independente por serviço.
+
+## Contexto acadêmico e uso
+
+Este repositório documenta a versão acadêmica do projeto, desenvolvido em equipe para o PIC I. O sistema deve ser utilizado em ambiente local e com dados fictícios.
+
+**Não utilize dados reais de clientes nem exponha a aplicação à internet sem uma revisão de segurança, implementação de autenticação e adequação das configurações do ambiente.**
