@@ -50,11 +50,9 @@ O projeto foi desenvolvido como atividade da disciplina **Projeto Interdisciplin
 
 ## Demonstração e materiais
 
-As capturas de tela e o material de apresentação do projeto estão organizados na pasta **Linkedin** do Google Drive:
+As capturas de tela e o PDF de apresentação serão disponibilizados diretamente neste repositório, na pasta `docs/imagens/`, para que a documentação do projeto possa ser consultada pelo próprio GitHub.
 
-[ Acessar imagens e apresentação do projeto](https://drive.google.com/drive/folders/1nx2E5Uj2jc5x2FxSpvd690gS4smuNdAO)
-
-O PDF de apresentação permanece no Drive; ele não faz parte dos arquivos de execução do sistema.
+O repositório não contém links para pastas externas de armazenamento.
 
 ## Requisitos
 
@@ -68,7 +66,7 @@ O PDF de apresentação permanece no Drive; ele não faz parte dos arquivos de e
 ## Instalação e execução
 
 1. Instale o [XAMPP](https://www.apachefriends.org/) e inicie os serviços **Apache** e **MySQL** pelo painel de controle.
-2. Copie os arquivos do repositório para a pasta `C:\xampp\htdocs\regua-machado-barbearia-main\`. Mantenha os arquivos PHP e HTML na raiz dessa pasta.
+2. Copie os arquivos do repositório para a pasta `C:\\xampp\\htdocs\\regua-machado-barbearia-main\\`. Mantenha os arquivos PHP e HTML na raiz dessa pasta.
 3. Acesse o [phpMyAdmin](http://localhost/phpmyadmin/).
 4. Para uma **instalação limpa**, abra a aba **SQL** e execute o arquivo `Database.sql` em um ambiente sem tabelas anteriores do projeto. O script cria o banco `forja_corte_dev`, seis tabelas e os cadastros iniciais de seis profissionais e seis serviços.
 5. Confira as configurações de conexão em `Config.php`:
